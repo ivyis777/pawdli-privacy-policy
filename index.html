@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | Pawdli</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --orange-600: #E8720C;
+            --orange-500: #F28A1F;
+            --orange-400: #F9A03F;
+            --orange-300: #FBB961;
+            --yellow-400: #FCD34D;
+            --yellow-300: #FDE68A;
+            --yellow-200: #FEF3C7;
+            --yellow-100: #FFFBEB;
+            --white: #FFFFFF;
+            --gray-50: #FAFAF9;
+            --gray-100: #F5F5F4;
+            --gray-600: #57534E;
+            --gray-700: #44403C;
+            --gray-800: #292524;
+            --gray-900: #1C1917;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--white);
+            color: var(--gray-700);
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        /* === HEADER === */
+        header {
+            background: linear-gradient(135deg, var(--orange-500) 0%, var(--orange-400) 40%, var(--yellow-400) 100%);
+            padding: 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: -60%;
+            right: -20%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(255,255,255,0.15) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        header::after {
+            content: '';
+            position: absolute;
+            bottom: -40%;
+            left: -10%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .header-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 40px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            width: 44px;
+            height: 44px;
+            background: var(--white);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .logo-text {
+            font-family: 'Quicksand', sans-serif;
+            font-size: 26px;
+            font-weight: 700;
+            color: var(--white);
+            letter-spacing: -0.5px;
+        }
+
+        .header-nav a {
+            color: rgba(255,255,255,0.9);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            margin-left: 28px;
+            transition: color 0.2s;
+        }
+
+        .header-nav a:hover {
+            color: var(--white);
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 40px 80px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-family: 'Quicksand', sans-serif;
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 12px;
+            letter-spacing: -1px;
+        }
+
+        .hero p {
+            color: rgba(255,255,255,0.85);
+            font-size: 16px;
+            font-weight: 400;
+        }
+
+        .wave-divider {
+            display: block;
+            width: 100%;
+            height: auto;
+            margin-top: -1px;
+        }
+
+        /* === MAIN CONTENT === */
+        .content-wrapper {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 60px 40px 80px;
+        }
+
+        .effective-date {
+            display: inline-block;
+            background: var(--yellow-200);
+            color: var(--orange-600);
+            font-size: 13px;
+            font-weight: 600;
+            padding: 6px 16px;
+            border-radius: 20px;
+            margin-bottom: 40px;
+        }
+
+        .intro-text {
+            font-size: 17px;
+            color: var(--gray-600);
+            margin-bottom: 50px;
+            padding-bottom: 40px;
+            border-bottom: 2px solid var(--yellow-200);
+        }
+
+        /* === SECTIONS === */
+        .policy-section {
+            margin-bottom: 48px;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 20px;
+        }
+
+        .section-number {
+            width: 36px;
+            height: 36px;
+            background: linear-gradient(135deg, var(--orange-500), var(--orange-400));
+            color: var(--white);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Quicksand', sans-serif;
+            font-size: 15px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .section-header h2 {
+            font-family: 'Quicksand', sans-serif;
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--gray-800);
+        }
+
+        .policy-section p {
+            margin-bottom: 14px;
+            font-size: 15px;
+            color: var(--gray-600);
+        }
+
+        .policy-section ul {
+            list-style: none;
+            padding: 0;
+            margin: 16px 0;
+        }
+
+        .policy-section ul li {
+            position: relative;
+            padding-left: 28px;
+            margin-bottom: 10px;
+            font-size: 15px;
+            color: var(--gray-600);
+        }
+
+        .policy-section ul li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 9px;
+            width: 8px;
+            height: 8px;
+            background: var(--orange-400);
+            border-radius: 50%;
+        }
+
+        .feature-card {
+            background: var(--yellow-100);
+            border-left: 4px solid var(--orange-400);
+            padding: 18px 22px;
+            border-radius: 0 12px 12px 0;
+            margin: 16px 0;
+        }
+
+        .feature-card strong {
+            color: var(--orange-600);
+            font-weight: 600;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, var(--yellow-100), var(--yellow-200));
+            padding: 24px 28px;
+            border-radius: 14px;
+            margin: 20px 0;
+            border: 1px solid var(--yellow-300);
+        }
+
+        .highlight-box p {
+            color: var(--gray-700);
+            margin-bottom: 0;
+        }
+
+        /* === TABLE OF CONTENTS === */
+        .toc {
+            background: var(--gray-50);
+            border-radius: 16px;
+            padding: 28px 32px;
+            margin-bottom: 50px;
+            border: 1px solid var(--gray-100);
+        }
+
+        .toc h3 {
+            font-family: 'Quicksand', sans-serif;
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--gray-800);
+            margin-bottom: 16px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .toc ol {
+            list-style: none;
+            padding: 0;
+            columns: 2;
+            column-gap: 32px;
+        }
+
+        .toc ol li {
+            margin-bottom: 8px;
+        }
+
+        .toc ol li a {
+            color: var(--orange-600);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .toc ol li a:hover {
+            color: var(--orange-500);
+            text-decoration: underline;
+        }
+
+        .toc ol li a span {
+            color: var(--gray-600);
+            margin-right: 6px;
+        }
+
+        /* === FOOTER === */
+        footer {
+            background: var(--gray-900);
+            color: rgba(255,255,255,0.6);
+            text-align: center;
+            padding: 40px;
+        }
+
+        .footer-logo {
+            font-family: 'Quicksand', sans-serif;
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--orange-400);
+            margin-bottom: 8px;
+        }
+
+        footer p {
+            font-size: 13px;
+        }
+
+        footer a {
+            color: var(--orange-400);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* === RESPONSIVE === */
+        @media (max-width: 768px) {
+            .header-top {
+                padding: 16px 20px;
+            }
+            .header-nav { display: none; }
+            .hero { padding: 40px 20px 60px; }
+            .hero h1 { font-size: 32px; }
+            .content-wrapper { padding: 40px 20px 60px; }
+            .toc ol { columns: 1; }
+            .section-header h2 { font-size: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-top">
+            <a href="https://app.pawdli.com" class="logo">
+                <div class="logo-icon">🐾</div>
+                <span class="logo-text">Pawdli</span>
+            </a>
+            <nav class="header-nav">
+                <a href="https://app.pawdli.com">Home</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+            </nav>
+        </div>
+        <div class="hero">
+            <h1>Privacy Policy</h1>
+            <p>Your trust matters — here's how we handle your data</p>
+        </div>
+        <svg class="wave-divider" viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+            <path d="M0 40C360 80 720 0 1080 40C1260 60 1380 50 1440 40V80H0V40Z" fill="#FFFFFF"/>
+        </svg>
+    </header>
+
+    <!-- CONTENT -->
+    <main class="content-wrapper">
+
+        <span class="effective-date">Effective Date: April 22, 2026</span>
+
+        <p class="intro-text">
+            Welcome to <strong>Pawdli</strong> ("we", "our", "us"). We are committed to protecting the privacy of our users ("you", "your"). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application and website at <strong>app.pawdli.com</strong> (collectively, the "Platform"). Please read this policy carefully. By using Pawdli, you agree to the practices described herein.
+        </p>
+
+        <!-- Table of Contents -->
+        <div class="toc">
+            <h3>Contents</h3>
+            <ol>
+                <li><a href="#s1"><span>01.</span> Information We Collect</a></li>
+                <li><a href="#s2"><span>02.</span> How We Use Your Information</a></li>
+                <li><a href="#s3"><span>03.</span> Features & Data Practices</a></li>
+                <li><a href="#s4"><span>04.</span> Payments & Transactions</a></li>
+                <li><a href="#s5"><span>05.</span> Third-Party Services</a></li>
+                <li><a href="#s6"><span>06.</span> Data Storage & Security</a></li>
+                <li><a href="#s7"><span>07.</span> Data Retention</a></li>
+                <li><a href="#s8"><span>08.</span> Your Rights</a></li>
+                <li><a href="#s9"><span>09.</span> Children's Privacy</a></li>
+                <li><a href="#s10"><span>10.</span> Changes to This Policy</a></li>
+                <li><a href="#s11"><span>11.</span> Contact Us</a></li>
+            </ol>
+        </div>
+
+        <!-- Section 1 -->
+        <div class="policy-section" id="s1">
+            <div class="section-header">
+                <div class="section-number">1</div>
+                <h2>Information We Collect</h2>
+            </div>
+            <p><strong>Personal Information:</strong> When you create an account, we may collect your name, email address, phone number, profile picture, and pet-related details (pet type, breed, name, age).</p>
+            <p><strong>Media Content:</strong> Photos, videos, and reels you upload to the platform.</p>
+            <p><strong>Payment Information:</strong> When you make purchases or bookings, payment details are processed through our third-party payment gateway (Razorpay). We do not store your full credit/debit card information on our servers.</p>
+            <p><strong>Usage Data:</strong> Device information, IP address, browser type, pages visited, time spent on features, and interaction patterns.</p>
+            <p><strong>Location Data:</strong> With your consent, we may collect location information to connect you with nearby pet parents, vets, and service providers.</p>
+            <p><strong>Communication Data:</strong> Messages, booking requests, and other communications made through the Platform.</p>
+        </div>
+
+        <!-- Section 2 -->
+        <div class="policy-section" id="s2">
+            <div class="section-header">
+                <div class="section-number">2</div>
+                <h2>How We Use Your Information</h2>
+            </div>
+            <p>We use the information we collect to:</p>
+            <ul>
+                <li>Provide, maintain, and improve the Platform and its features</li>
+                <li>Process transactions, bookings, and payments</li>
+                <li>Connect you with other pet parents, vets, and service providers</li>
+                <li>Personalise your experience and content recommendations</li>
+                <li>Send notifications about bookings, orders, and platform updates</li>
+                <li>Ensure the safety and security of our community</li>
+                <li>Comply with legal obligations</li>
+            </ul>
+        </div>
+
+        <!-- Section 3 -->
+        <div class="policy-section" id="s3">
+            <div class="section-header">
+                <div class="section-number">3</div>
+                <h2>Features & Data Practices</h2>
+            </div>
+            <p>Pawdli offers multiple features, each of which may involve specific data handling:</p>
+
+            <div class="feature-card">
+                <strong>Reels:</strong> When you upload or view reels, we collect the media content, engagement data (views, likes), and associated metadata. Uploaded reels are visible to other users on the Platform.
+            </div>
+
+            <div class="feature-card">
+                <strong>Pet Store:</strong> Our marketplace hosts products from third-party sellers. When you purchase items, we collect order details, shipping address, and payment information. Product fulfilment is handled by the respective third-party seller.
+            </div>
+
+            <div class="feature-card">
+                <strong>Pet Parent Community:</strong> To connect you with other pet parents, we may use your pet category/type, location, and profile information. Your profile is visible to other registered users in your category.
+            </div>
+
+            <div class="feature-card">
+                <strong>Pet Radio & Podcast:</strong> When you subscribe or pay to listen to radio sessions or podcasts, we collect your listening history, subscription details, and payment data. Audio content is streamed and not stored on your device.
+            </div>
+
+            <div class="feature-card">
+                <strong>Pet Therapy:</strong> When you book a therapy session to spend time with a pet, we collect your booking preferences, scheduling information, and payment details. Session data is shared with the therapy provider.
+            </div>
+
+            <div class="feature-card">
+                <strong>Pet Vet:</strong> When you use the vet feature, we collect information about your pet's health concerns, appointment details, and vet preferences. Health-related information is shared only with the booked veterinary professional.
+            </div>
+
+            <div class="feature-card">
+                <strong>Goodbye Buddy:</strong> When you submit a request for pet burial/farewell services, we collect the relevant details you provide. This information is shared with our service partners to fulfil the request with dignity and care.
+            </div>
+
+            <div class="feature-card">
+                <strong>Pet Adoption:</strong> When you list a pet for adoption or express interest in adopting, we collect pet details, your contact information, and preferences. This data is shared between the adopter and the person listing the pet.
+            </div>
+        </div>
+
+        <!-- Section 4 -->
+        <div class="policy-section" id="s4">
+            <div class="section-header">
+                <div class="section-number">4</div>
+                <h2>Payments & Transactions</h2>
+            </div>
+            <p>All payments on Pawdli are processed through <strong>Razorpay</strong>, a PCI-DSS compliant payment gateway. We do not store your complete card details on our servers. Razorpay's privacy policy governs the handling of your payment data. Please refer to <a href="https://razorpay.com/privacy/" target="_blank" style="color: var(--orange-600);">Razorpay's Privacy Policy</a> for details.</p>
+            <p>We retain transaction records (amount, date, order ID, status) for accounting and dispute resolution purposes.</p>
+        </div>
+
+        <!-- Section 5 -->
+        <div class="policy-section" id="s5">
+            <div class="section-header">
+                <div class="section-number">5</div>
+                <h2>Third-Party Services</h2>
+            </div>
+            <p>We may use or integrate with the following third-party services:</p>
+            <ul>
+                <li><strong>Razorpay</strong> — for payment processing</li>
+                <li><strong>Amazon Web Services (AWS)</strong> — for hosting and data storage (including S3 for media files)</li>
+                <li><strong>Third-party sellers</strong> — for product fulfilment in the Pet Store</li>
+                <li><strong>Veterinary professionals and therapy providers</strong> — for service delivery</li>
+                <li><strong>Analytics providers</strong> — for understanding usage patterns and improving the Platform</li>
+            </ul>
+            <p>These third parties have their own privacy policies, and we encourage you to review them.</p>
+        </div>
+
+        <!-- Section 6 -->
+        <div class="policy-section" id="s6">
+            <div class="section-header">
+                <div class="section-number">6</div>
+                <h2>Data Storage & Security</h2>
+            </div>
+            <p>Your data is stored on secure servers hosted on <strong>Amazon Web Services (AWS)</strong>. We implement industry-standard security measures including encryption in transit (SSL/TLS), access controls, and regular security reviews.</p>
+            <div class="highlight-box">
+                <p>While we strive to protect your personal information, no method of transmission over the Internet or electronic storage is 100% secure. We cannot guarantee absolute security but are committed to safeguarding your data to the best of our ability.</p>
+            </div>
+        </div>
+
+        <!-- Section 7 -->
+        <div class="policy-section" id="s7">
+            <div class="section-header">
+                <div class="section-number">7</div>
+                <h2>Data Retention</h2>
+            </div>
+            <p>We retain your personal data for as long as your account is active or as needed to provide you with our services. If you delete your account, we will remove your personal data within 90 days, except where retention is required by law or for legitimate business purposes (such as resolving disputes or enforcing agreements).</p>
+            <p>Media content (reels, photos) that you have deleted will be removed from our servers within 30 days.</p>
+        </div>
+
+        <!-- Section 8 -->
+        <div class="policy-section" id="s8">
+            <div class="section-header">
+                <div class="section-number">8</div>
+                <h2>Your Rights</h2>
+            </div>
+            <p>Depending on your jurisdiction, you may have the following rights:</p>
+            <ul>
+                <li><strong>Access:</strong> Request a copy of your personal data</li>
+                <li><strong>Correction:</strong> Request correction of inaccurate data</li>
+                <li><strong>Deletion:</strong> Request deletion of your personal data</li>
+                <li><strong>Portability:</strong> Request your data in a portable format</li>
+                <li><strong>Withdraw Consent:</strong> Withdraw consent where processing is based on consent</li>
+                <li><strong>Objection:</strong> Object to processing of your personal data</li>
+            </ul>
+            <p>To exercise any of these rights, please contact us using the details in the Contact Us section below.</p>
+        </div>
+
+        <!-- Section 9 -->
+        <div class="policy-section" id="s9">
+            <div class="section-header">
+                <div class="section-number">9</div>
+                <h2>Children's Privacy</h2>
+            </div>
+            <p>Pawdli is not intended for children under the age of 13. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided us with personal data, please contact us immediately so we can take steps to remove such information.</p>
+        </div>
+
+        <!-- Section 10 -->
+        <div class="policy-section" id="s10">
+            <div class="section-header">
+                <div class="section-number">10</div>
+                <h2>Changes to This Policy</h2>
+            </div>
+            <p>We may update this Privacy Policy from time to time. When we make changes, we will update the "Effective Date" at the top of this page and notify you through the Platform or via email. We encourage you to review this policy periodically.</p>
+        </div>
+
+        <!-- Section 11 -->
+        <div class="policy-section" id="s11">
+            <div class="section-header">
+                <div class="section-number">11</div>
+                <h2>Contact Us</h2>
+            </div>
+            <p>If you have any questions, concerns, or requests regarding this Privacy Policy, please contact us at:</p>
+            <div class="highlight-box">
+                <p><strong>Pawdli</strong><br>
+                Email: <a href="mailto:support@pawdli.com" style="color: var(--orange-600);">support@pawdli.com</a><br>
+                Website: <a href="https://app.pawdli.com" style="color: var(--orange-600);">app.pawdli.com</a></p>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-logo">🐾 Pawdli</div>
+        <p>&copy; 2026 Pawdli. All rights reserved.</p>
+        <p style="margin-top: 8px;"><a href="#">Privacy Policy</a> &nbsp;·&nbsp; <a href="#">Terms of Service</a></p>
+    </footer>
+
+</body>
+</html>
